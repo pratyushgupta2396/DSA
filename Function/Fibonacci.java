@@ -2,7 +2,7 @@
 import java.lang.*; 
 import java.io.*;
 
-public class Main
+public class Main 
 { 
 
 	public static void fibo(int n){
