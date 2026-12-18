@@ -2,7 +2,7 @@ import java.util.Arrays;
 import java.util.Scanner;
 
 public class Main {
-
+ 
     public static void reverseArray(int [] arr, int i, int j){
         while(i < j){
             int temp = arr[i];
