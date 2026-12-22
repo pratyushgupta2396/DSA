@@ -2,7 +2,7 @@
 import java.lang.*;
 import java.io.*;
 class Solution{ 
-    public int reverseInteger(int x) {
+    public int reverseInteger(int x) { 
         // write code here
         int rev = 0;
         while (x != 0) {
