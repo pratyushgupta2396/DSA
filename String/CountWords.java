@@ -5,7 +5,7 @@ import java.util.*;
 class Main {
  
   public static void main(String[] args) {
-    Scanner sc = new Scanner(System.in);
+    Scanner sc = new Scanner(System.in); 
     int t = sc.nextInt();
     String p = sc.nextLine();
     while (t > 0) { 
